@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="RECICLAJEANS - Diseño de Moda Sustentable. Conectá con nosotros, accedé a recursos y sumate a la comunidad.">
   <title>RECICLAJEANS | Diseño de Moda Sustentable</title>
-  <link rel="icon" type="image/jpeg" href="logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
@@ -829,66 +828,6 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition: none !important; }
     }
-
-    /* ===== Mejoras interactivas ===== */
-    @media (min-width:681px){ .visual-badge { bottom:-22px; } }
-    [hidden] { display:none !important; }
-    section, main { scroll-margin-top: 80px; }
-    .site-header { position: sticky; top:0; z-index:50; padding:14px 0; background:rgba(246,243,238,.92); backdrop-filter:blur(10px); border-bottom:1px solid #E3DDD3; }
-    .progress { position:absolute; left:0; bottom:-1px; height:3px; width:0; background:linear-gradient(90deg,var(--leaf),#C98B4B); }
-    .menu-btn { display:none; font:inherit; font-weight:500; color:var(--denim); background:none; border:1px solid #C9D5DD; border-radius:999px; padding:8px 16px; cursor:pointer; }
-    .hero h1 .soft { display:inline-block; }
-    .hint { font-size:.9rem; color:var(--ink-muted); margin:-24px 0 36px; }
-    h2.big { font-family:'Fraunces',Georgia,serif; font-size:clamp(2rem,4.5vw,3.2rem); line-height:1.1; margin:0; color:var(--denim-dark); }
-    button.chip, .opt { font:inherit; cursor:pointer; border:1px solid #C9D5DD; background:var(--paper); color:var(--denim); border-radius:999px; padding:9px 16px; transition:.2s; }
-    button.chip[aria-pressed="true"], .opt:hover { background:var(--denim); color:#F6F3EE; border-color:var(--denim); }
-    button.chip.seen::after { content:" ✓"; }
-    .lab { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:40px; align-items:start; }
-    .jean-box { background:linear-gradient(180deg,#E4EAEE,#D3DDE4); border-radius:24px; padding:24px; }
-    .jean { display:block; width:100%; max-width:320px; margin:0 auto; }
-    .zone { cursor:pointer; }
-    .zone .f { fill:#5C7F9B; stroke:#2F4F66; stroke-width:2; transition:fill .2s; }
-    .zone:hover .f { fill:#46708F; }
-    .zone.on .f { fill:#223B4D; }
-    .stitch { fill:none; stroke:#E0A960; stroke-width:1.4; stroke-dasharray:5 4; pointer-events:none; }
-    .num circle { fill:#FFFDF9; } .num text { font:600 13px 'DM Sans',sans-serif; fill:#223B4D; text-anchor:middle; }
-    .num { pointer-events:none; }
-    .chips { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px; }
-    .panel { background:var(--paper); border:1px solid #E5E1D9; border-radius:20px; padding:30px; box-shadow:var(--shadow); }
-    .panel h3 { font-family:'Fraunces',Georgia,serif; font-size:1.7rem; line-height:1.2; margin:0 0 8px; color:var(--denim-dark); }
-    .tags { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0; }
-    .tags span { background:var(--leaf-soft); border-radius:8px; padding:4px 10px; font-size:.82rem; }
-    .check { display:flex; gap:12px; align-items:flex-start; padding:11px 0; border-bottom:1px solid #EBE8E2; cursor:pointer; }
-    .check input { width:20px; height:20px; margin-top:3px; accent-color:var(--leaf); flex-shrink:0; }
-    .check input:checked + span { color:var(--ink-muted); text-decoration:line-through; }
-    .meter { height:10px; background:#E3DFD6; border-radius:9px; overflow:hidden; margin:14px 0; }
-    .meter i { display:block; height:100%; width:0; background:var(--leaf); transition:width .35s; }
-    .quiz { background:var(--denim-dark); color:#F6F3EE; }
-    .quiz .panel { max-width:720px; margin:0 auto; color:var(--ink); text-align:center; }
-    .quiz h2.big { color:#F6F3EE; text-align:center; margin-bottom:28px; }
-    .opts { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:20px; }
-    .impact { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
-    .impact input[type=range] { width:100%; accent-color:var(--denim); height:32px; }
-    .stats { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-    .stat { background:var(--paper); border-radius:18px; padding:24px; border:1px solid #E5E1D9; }
-    .stat b { display:block; font-family:'Fraunces',Georgia,serif; font-size:clamp(1.7rem,4vw,2.5rem); color:var(--denim); }
-    .fine { font-size:.8rem; color:var(--ink-muted); }
-    .float-wa { position:fixed; right:18px; bottom:18px; z-index:40; background:var(--denim); color:#fff; border-radius:999px; padding:13px 20px; text-decoration:none; font-weight:500; box-shadow:0 8px 22px rgba(36,50,61,.3); }
-    .site-footer { padding-bottom:90px; }
-    .js .reveal { opacity:0; transform:translateY(24px); transition:opacity .6s, transform .6s; }
-    .js .reveal.in { opacity:1; transform:none; }
-    :focus-visible { outline:3px solid #C98B4B; outline-offset:2px; }
-    @media (max-width:980px){ .lab,.impact { grid-template-columns:1fr; } }
-    @media (max-width:680px){
-      .menu-btn { display:block; }
-      .nav { display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:16px; padding:20px; background:var(--bg); border-bottom:1px solid var(--line); }
-      .nav.open { display:flex; }
-      .nav a:not(.nav-cta) { display:block; }
-      .hero-visual { order:0; }
-      .panel { padding:22px; }
-      .brand-mark { font-size:.85rem; }
-    }
-    @media (prefers-reduced-motion: reduce){ .js .reveal { opacity:1; transform:none; } }
   </style>
 </head>
 <body>
@@ -900,17 +839,13 @@
         <span class="mark">R</span>
         <span>RECICLAJEANS</span>
       </a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
-      <nav class="nav" id="menu" aria-label="Principal">
-        <a href="#jean">Tu jean</a>
-        <a href="#reto">Reto</a>
+      <nav class="nav" aria-label="Principal">
         <a href="#sobre">Sobre el proyecto</a>
         <a href="#recursos">Recursos</a>
         <a href="#comunidad">Comunidad</a>
         <a class="nav-cta" href="https://walink.co/44ffd5" target="_blank" rel="noopener noreferrer">Contactar</a>
       </nav>
     </div>
-    <div class="progress" aria-hidden="true"></div>
   </header>
 
   <main id="inicio">
@@ -919,15 +854,17 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">Diseño de moda sustentable</p>
-          <h1>Tus jeans viejos tienen <span class="soft">otra vida.</span></h1>
+          <h1>Moda con <span class="soft">nueva vida.</span></h1>
           <p class="hero-lead">
             RECICLAJEANS es un proyecto de diseño de moda sustentable que impulsa una forma más consciente de crear, usar y valorar la indumentaria. Conectá, aprendé y sumate a la comunidad.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#jean">Descubrí qué puede ser tu jean ↓</a>
-            <a class="btn btn-outline" href="https://walink.co/44ffd5" target="_blank" rel="noopener noreferrer">Escribinos por WhatsApp</a>
+            <a class="btn btn-primary" href="https://walink.co/44ffd5" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Escribinos por WhatsApp
+            </a>
+            <a class="btn btn-outline" href="#recursos">Ver recursos</a>
           </div>
-          <p class="hint">¿Tenés un jean que ya no usás? Tocalo, transformalo y sumate al reto.</p>
           <div class="hero-meta">
             <span><span class="dot" aria-hidden="true"></span>Moda sustentable</span>
             <span><span class="dot" aria-hidden="true"></span>Comunidad &amp; aprendizaje</span>
@@ -938,7 +875,7 @@
         <div class="hero-visual" aria-hidden="true">
           <div class="visual-card">
             <div class="visual-inner">
-              <img class="avatar" src="logo.jpg" alt="Logo de RECICLAJEANS" width="180" height="180">
+              <img class="avatar" src="https://ugc.production.linktr.ee/7bd7581b-b4e4-4880-826a-00bc733e1963_Mesa-de-trabajo-4.png?io=true&size=avatar-v3_0" alt="Logo de RECICLAJEANS" width="180" height="180">
               <p class="visual-name">RECICLAJEANS</p>
               <p class="visual-tag">Diseño de Moda Sustentable</p>
             </div>
@@ -948,41 +885,6 @@
             <span class="badge-value">Reutilizar · Crear · Consciente</span>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Jean interactivo -->
-    <section id="jean" aria-labelledby="jean-t">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div><p class="section-label">Probalo</p><h2 class="big" id="jean-t">Tocá una parte del jean.</h2></div>
-          <p>Cada parte puede convertirse en algo nuevo. Explorá las 5 y marcá los pasos a medida que avanzás.</p>
-        </div>
-        <div class="lab reveal">
-          <div class="jean-box">
-            <svg class="jean" viewBox="0 0 320 480" aria-hidden="true">
-              <g class="zone" data-z="1"><path class="f" d="M70 60H250L258 180H62Z"/><path class="stitch" d="M72 74L160 90L248 74M160 90V180"/></g>
-              <g class="zone" data-z="0"><path class="f" d="M70 28H250V60H70Z"/><path class="stitch" d="M74 35H246M74 53H246"/></g>
-              <g class="zone" data-z="3"><path class="f" d="M62 180H160L142 420H74Z"/><path class="f" d="M160 180H258L246 420H178Z"/><path class="stitch" d="M72 186L82 414M248 186L238 414"/></g>
-              <g class="zone" data-z="2"><path class="f" d="M90 100H144V146L117 164L90 146Z"/><path class="f" d="M176 100H230V146L203 164L176 146Z"/><path class="stitch" d="M95 106H139V143L117 157L95 143ZM181 106H225V143L203 157L181 143Z"/></g>
-              <g class="zone" data-z="4"><path class="f" d="M74 420H142L141 452H75Z"/><path class="f" d="M178 420H246L245 452H179Z"/><path class="stitch" d="M78 444H138M182 444H242"/></g>
-              <g class="num"><circle cx="160" cy="44" r="12"/><text x="160" y="49">1</text><circle cx="160" cy="124" r="12"/><text x="160" y="129">2</text><circle cx="203" cy="128" r="12"/><text x="203" y="133">3</text><circle cx="112" cy="300" r="12"/><text x="112" y="305">4</text><circle cx="212" cy="436" r="12"/><text x="212" y="441">5</text></g>
-            </svg>
-          </div>
-          <div>
-            <div class="chips" id="chips"></div>
-            <div class="panel" id="panel" aria-live="polite"></div>
-            <p class="fine" id="seen"></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Test -->
-    <section class="quiz" id="test" aria-labelledby="test-t">
-      <div class="wrap reveal">
-        <h2 class="big" id="test-t">¿Qué proyecto es para vos?</h2>
-        <div class="panel" id="quiz" aria-live="polite"></div>
       </div>
     </section>
 
@@ -1039,40 +941,6 @@
         </div>
       </div>
     </section>
-    <!-- Impacto -->
-    <section id="impacto" aria-labelledby="imp-t">
-      <div class="wrap impact reveal">
-        <div>
-          <p class="section-label">Tu placard</p>
-          <h2 class="big" id="imp-t">¿Cuánta agua hay guardada ahí?</h2>
-          <p><label for="rng">Jeans que casi no usás: <strong id="n">3</strong></label></p>
-          <input type="range" id="rng" min="1" max="15" value="3">
-          <p class="fine">Estimación según el <a href="https://levistrauss.com/2015/03/17/lca-findings" target="_blank" rel="noopener noreferrer">análisis de ciclo de vida de Levi's (2015)</a> para un jean 501: unos 3.800 litros de agua y 33,4 kg de CO₂ en toda su vida útil, incluidos los lavados. Cada prenda es distinta. No es un ahorro: es la huella que conviene aprovechar usando el jean por más tiempo.</p>
-        </div>
-        <div class="stats">
-          <div class="stat"><b id="agua">11.400</b>litros de agua</div>
-          <div class="stat"><b id="co2">100</b>kg de CO₂</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Reto -->
-    <section class="about" id="reto" aria-labelledby="reto-t">
-      <div class="wrap lab reveal">
-        <div>
-          <p class="section-label">Reto RECICLAJEANS</p>
-          <h2 class="big" id="reto-t">7 días, un jean, una pieza nueva.</h2>
-          <p>Marcá un paso por día. Tu avance queda guardado en este navegador, así podés volver mañana y seguir.</p>
-          <a class="btn btn-primary" href="https://chat.whatsapp.com/LppzmZkm14P6iZAfhujKkX" target="_blank" rel="noopener noreferrer">Compartí tu avance en la comunidad</a>
-        </div>
-        <div class="panel">
-          <strong id="reto-txt" aria-live="polite"></strong>
-          <div class="meter" aria-hidden="true"><i id="reto-bar"></i></div>
-          <div id="dias"></div>
-        </div>
-      </div>
-    </section>
-
     <!-- Recursos / enlaces -->
     <section class="links-section" id="recursos" aria-labelledby="recursos-titulo">
       <div class="wrap">
@@ -1276,86 +1144,5 @@
     </div>
   </footer>
 
-
-  <a class="float-wa" href="https://walink.co/44ffd5" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-  <script>
-  (function(){
-    var $=function(q){return document.querySelector(q)}, $$=function(q){return [].slice.call(document.querySelectorAll(q))};
-    var store={get:function(k){try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return {}}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-    function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e}
-    function checks(box,list,key,prefix,after){
-      var saved=store.get(key);
-      list.forEach(function(t,i){
-        var l=el('label','check'),c=el('input'),id=prefix+i;c.type='checkbox';c.checked=!!saved[id];
-        c.onchange=function(){var s=store.get(key);s[id]=c.checked;store.set(key,s);if(after)after()};
-        l.appendChild(c);l.appendChild(el('span','',t));box.appendChild(l);
-      });
-    }
-    var P=[
-     {zona:'Cintura',t:'Cinturón con historia',d:'La pretina ya viene reforzada, con botón y presillas.',tags:['Fácil','30 min','Tijera, aguja e hilo'],pasos:['Descosé o cortá la pretina al ras de la costura','Rematá los bordes con una puntada','Si queda corto, sumale un tramo de otra pretina','Usá el botón original como cierre']},
-     {zona:'Parte superior',t:'Bolso de mano',d:'La cadera del jean ya tiene forma de bolso.',tags:['Intermedio','2 h','Máquina o aguja'],pasos:['Cortá las piernas por debajo del tiro','Dá vuelta la prenda y cosé la base','Armá dos manijas con tiras de una pierna','Cosé las manijas a la cintura']},
-     {zona:'Bolsillo',t:'Organizador de pared',d:'Varios bolsillos juntos ordenan lápices, herramientas o el cargador.',tags:['Fácil','45 min','Tela de base e hilo'],pasos:['Recortá los bolsillos con un margen de tela','Cortá un rectángulo de base','Distribuí y cosé los bolsillos sin tapar las bocas','Agregá una tira para colgarlo']},
-     {zona:'Pierna',t:'Delantal de taller',d:'El paño más grande del jean, ideal para una pieza resistente.',tags:['Intermedio','1 h 30','Tijera, hilo y tiras'],pasos:['Abrí las piernas por la costura interna','Uní los dos paños y marcá la forma del delantal','Hacé un dobladillo en los bordes','Sumá tiras para el cuello y la cintura','Cosé un bolsillo trasero al frente']},
-     {zona:'Botamanga',t:'Posavasos en espiral',d:'El dobladillo es grueso y firme: perfecto para enrollar.',tags:['Muy fácil','20 min','Pegamento textil o hilo'],pasos:['Cortá las botamangas y abrilas en tiras','Enrollá la tira bien apretada','Fijá cada vuelta con pegamento o puntadas','Dejá secar y usalo']}
-    ];
-    var seen={},chips=$('#chips'),panel=$('#panel');
-    P.forEach(function(p,i){var b=el('button','chip',(i+1)+'. '+p.zona);b.type='button';b.onclick=function(){show(i)};chips.appendChild(b)});
-    function show(i){
-      var p=P[i];seen[i]=1;panel.textContent='';
-      panel.appendChild(el('h3','',p.t));panel.appendChild(el('div','',p.d));
-      var tg=el('div','tags');p.tags.forEach(function(x){tg.appendChild(el('span','',x))});panel.appendChild(tg);
-      checks(panel,p.pasos,'rj-pasos','p'+i+'-');
-      $$('.chip').forEach(function(b,j){b.setAttribute('aria-pressed',i===j);b.classList.toggle('seen',!!seen[j])});
-      $$('.zone').forEach(function(z){z.classList.toggle('on',+z.dataset.z===i)});
-      var n=Object.keys(seen).length;
-      $('#seen').textContent=n===5?'¡Recorriste todo el jean! Ahora elegí uno y arrancá el reto.':'Exploraste '+n+' de 5 partes.';
-    }
-    $$('.zone').forEach(function(z){z.addEventListener('click',function(){show(+z.dataset.z)})});
-    show(1);
-
-    var Q=[
-     ['¿Cuánta experiencia tenés cosiendo?',[['Ninguna',0],['Algo',1],['Me doy maña',2]]],
-     ['¿Cuánto tiempo tenés?',[['Un ratito',0],['Una hora',1],['Una tarde',2]]],
-     ['¿Qué te gustaría lograr?',[['Un detalle para casa',0],['Algo para mi espacio de trabajo',1],['Algo para llevar puesto o a mano',2]]]
-    ],qi=0,ans=[],box=$('#quiz');
-    function quiz(){
-      box.textContent='';
-      if(qi<Q.length){
-        box.appendChild(el('p','fine','Pregunta '+(qi+1)+' de '+Q.length));box.appendChild(el('h3','',Q[qi][0]));
-        var o=el('div','opts');Q[qi][1].forEach(function(a){var b=el('button','opt',a[0]);b.type='button';b.onclick=function(){ans.push(a[1]);qi++;quiz()};o.appendChild(b)});box.appendChild(o);
-      }else{
-        var skill=ans[0],time=ans[1],goal=ans[2];
-        var easy=skill===0||time===0;
-        var r=goal===0?4:goal===1?(easy?2:3):(easy?0:1);
-        box.appendChild(el('p','fine','Tu proyecto ideal'));box.appendChild(el('h3','',P[r].t));box.appendChild(el('p','',P[r].d+' Tiempo estimado: '+P[r].tags[1]+'.'));
-        var o2=el('div','opts'),v=el('button','opt','Ver el paso a paso'),n=el('button','opt','Repetir');v.type=n.type='button';
-        v.onclick=function(){show(r);$('#jean').scrollIntoView()};n.onclick=function(){qi=0;ans=[];quiz()};
-        o2.appendChild(v);o2.appendChild(n);box.appendChild(o2);
-      }
-    }
-    quiz();
-
-    var D=['Día 1: elegí un jean que ya no usás','Día 2: lavalo y revisá manchas y roturas','Día 3: elegí tu proyecto','Día 4: marcá y cortá','Día 5: armá la pieza','Día 6: sumale un detalle propio','Día 7: sacale una foto y compartila'];
-    function reto(){var n=$$('#dias input:checked').length;$('#reto-bar').style.width=(n/7*100)+'%';$('#reto-txt').textContent=n===7?'¡Reto completado! 🎉':n+' de 7 días completados'}
-    checks($('#dias'),D,'rj-reto','d',reto);reto();
-
-    var rng=$('#rng');
-    rng.oninput=function(){var n=+rng.value;$('#n').textContent=n;$('#agua').textContent=(n*3800).toLocaleString('es-AR');$('#co2').textContent=Math.round(n*33.4).toLocaleString('es-AR')};
-
-    var btn=$('.menu-btn'),menu=$('#menu');
-    function setMenu(o){menu.classList.toggle('open',o);btn.setAttribute('aria-expanded',o)}
-    btn.onclick=function(){setMenu(!menu.classList.contains('open'))};
-    menu.addEventListener('click',function(e){if(e.target.tagName==='A')setMenu(false)});
-
-    var bar=$('.progress');
-    addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
-
-    if('IntersectionObserver' in window){
-      document.documentElement.classList.add('js');
-      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -40px'});
-      $$('.reveal,.link-card,.community-box').forEach(function(e){e.classList.add('reveal');io.observe(e)});
-    }
-  })();
-  </script>
 </body>
 </html>
